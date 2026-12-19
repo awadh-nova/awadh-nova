@@ -45,7 +45,7 @@ All visuals are conceptual representations, not completed construction or verifi
 **PROJECT NAME:** AWADH NOVA
 
 **Official Website:** https://awadhnova.wordpress.com/
-https://sites.google.com/view/awadhnova
+**google link :** https://sites.google.com/view/awadhnova
 
 ---
 
