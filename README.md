@@ -3,7 +3,6 @@
 ### A FUTURISTIC MEGA-LANDMARK VISION
 
 **Presented by PROJECT 亗丂卂尺ズ卂尺**
-![AWADH NOVA Architectural Concept](latest Futuristic Golden Dawn Cityscape.png)
 
 ---
 
