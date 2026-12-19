@@ -4,7 +4,7 @@
 
 **Presented by PROJECT 亗丂卂尺ズ卂尺**
 
----
+![AWADH NOVA Architectural Concept](latest%20Futuristic%20Golden%20Dawn%20Cityscape.png)
 
 ## WELCOME TO AWADH NOVA
 
