@@ -45,18 +45,23 @@ All visuals are conceptual representations, not completed construction or verifi
 **PROJECT NAME:** AWADH NOVA
 
 **Official Website:** https://awadhnova.wordpress.com/
+https://sites.google.com/view/awadhnova
 
-<!--
+---
+
+## 🏙️ ARCHITECTURAL CONCEPT GALLERY
+
+Welcome to the visual world of AWADH NOVA.
+
+Our vision is to conceptualize a futuristic mega-tall landmark
+with the ambition to surpass the height of Burj Khalifa.
+
+### Main Architectural Vision
+
+![AWADH NOVA](latest%20Futuristic%20Golden%20Dawn%20Cityscape.png)
+
+*An artistic representation of the AWADH NOVA mega-landmark concept.*
+
+Note: This is an architectural concept visualisation, not a verified engineering design.<!--
 **awadh-nova/awadh-nova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
