@@ -64,3 +64,20 @@ with the ambition to surpass the height of Burj Khalifa.
 
 Note: This is an architectural concept visualisation, not a verified engineering design.<!--
 **awadh-nova/awadh-nova** is a ✨ _special_ ✨ repository.
+
+---
+
+## 🌐 OFFICIAL PROJECT PLATFORMS
+
+Explore AWADH NOVA across our official platforms.
+
+### Google Sites
+[Visit AWADH NOVA on Google Sites](https://sites.google.com/view/awadhnova)
+
+### WordPress
+[Visit AWADH NOVA on WordPress](https://awadhnova.wordpress.com/)
+
+### GitHub
+(https://github.com/awadh-nova/awadh-nova)
+
+**PROJECT IDENTITY:** PROJECT 亗丂卂尺ズ卂尺
