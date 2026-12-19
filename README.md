@@ -62,8 +62,7 @@ with the ambition to surpass the height of Burj Khalifa.
 
 *An artistic representation of the AWADH NOVA mega-landmark concept.*
 
-Note: This is an architectural concept visualisation, not a verified engineering design.<!--
-**awadh-nova/awadh-nova** is a ✨ _special_ ✨ repository.
+Note: This is an architectural concept visualisation, not a verified engineering design.
 
 ---
 
@@ -78,6 +77,6 @@ Explore AWADH NOVA across our official platforms.
 [Visit AWADH NOVA on WordPress](https://awadhnova.wordpress.com/)
 
 ### GitHub
-(https://github.com/awadh-nova/awadh-nova)
+[Explore our project documentation](https://github.com/awadh-nova/awadh-nova)
 
 **PROJECT IDENTITY:** PROJECT 亗丂卂尺ズ卂尺
