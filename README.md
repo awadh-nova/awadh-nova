@@ -14,19 +14,20 @@ Our vision is to conceptualize a landmark that aspires to rise beyond the height
 
 This is a long-term architectural vision, representing the ambition to explore the boundaries of extraordinary engineering and design.
 
-## FOUNDER
+## MEET THE FOUNDER
 
-**Founder of PROJECT 亗丂卂尺ズ卂尺**
+**THE VISION BEHIND PROJECT                亗丂卂尺ズ卂尺  -AWADH NOVA
+Founder: 亗丂卂尺ズ卂尺  (MANISH CHAUHAN)**
 
-The project represents a vision built on ambition, creativity, innovation and the determination to think beyond conventional boundaries.
+PROJECT 亗丂卂尺ズ卂尺 originates from an ambition to think beyond conventional boundaries and explore possibilities for India's future.
 
-## OUR VISION
+The founder's interests include entrepreneurship, infrastructure, engineering, technology, innovation and urban transformation.
 
-- Futuristic mega-tall architecture.
-- Landmark-scale building concepts.
-- Innovative architectural design.
-- Next-generation urban development.
-- A vision of extraordinary engineering.
+The vision is to develop knowledge, build meaningful ideas and work towards turning ambitious concepts into well-researched proposals.
+
+A journey driven by ambition, learning, discipline and innovation.
+
+
 
 ## PROJECT STATUS
 
