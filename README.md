@@ -17,7 +17,7 @@ This is a long-term architectural vision, representing the ambition to explore t
 ## MEET THE FOUNDER
 
 **THE VISION BEHIND PROJECT                亗丂卂尺ズ卂尺  -AWADH NOVA
-Founder: 亗丂卂尺ズ卂尺  (MANISH CHAUHAN)**
+Founder: 亗丂卂尺ズ卂尺  (SARKARROYAL)**
 
 PROJECT 亗丂卂尺ズ卂尺 originates from an ambition to think beyond conventional boundaries and explore possibilities for India's future.
 
